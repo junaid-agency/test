@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ads Global Agency | Premium Facebook Marketing</title>
+    
+    <meta content='text/html; charset=UTF-8' http-equiv='Content-Type'/>
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    
+    <link rel="icon" type="image/png" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAj7ZuYPMmHw4QL3Wc_rqtJwMLx1jHaaLxs1UcheJYY2LmnvJpRhtUrDfrdGQqfq7FdhQNBc8prZlza_9R2gacx5FzE8B4MOF1EbOopkBnCkIUn1gU2oXLAx62OEoJg6jMWu-JxFzPboo2ris0LEmm_3nlTB1tLcetMGtm558uNfWxaBvj64AVSZ0h1bc/s16000/685256823_828503786966907_1670548691560376494_n-modified.png">
+    <link rel="shortcut icon" type="image/x-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAj7ZuYPMmHw4QL3Wc_rqtJwMLx1jHaaLxs1UcheJYY2LmnvJpRhtUrDfrdGQqfq7FdhQNBc8prZlza_9R2gacx5FzE8B4MOF1EbOopkBnCkIUn1gU2oXLAx62OEoJg6jMWu-JxFzPboo2ris0LEmm_3nlTB1tLcetMGtm558uNfWxaBvj64AVSZ0h1bc/s16000/685256823_828503786966907_1670548691560376494_n-modified.png">
+    <link rel="apple-touch-icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAj7ZuYPMmHw4QL3Wc_rqtJwMLx1jHaaLxs1UcheJYY2LmnvJpRhtUrDfrdGQqfq7FdhQNBc8prZlza_9R2gacx5FzE8B4MOF1EbOopkBnCkIUn1gU2oXLAx62OEoJg6jMWu-JxFzPboo2ris0LEmm_3nlTB1tLcetMGtm558uNfWxaBvj64AVSZ0h1bc/s16000/685256823_828503786966907_1670548691560376494_n-modified.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --brand-blue: #2563eb;
+            --brand-dark: #1e3a8a;
+            --brand-accent: #3b82f6;
+        }
+        body { 
+            font-family: 'Hind Siliguri', 'Inter', sans-serif; 
+            scroll-behavior: smooth;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+        
+        .reveal {
+            position: relative;
+            transform: translateY(30px);
+            opacity: 0;
+            transition: 0.8s all cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .premium-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            background: white;
+        }
+        .premium-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 22px 40px rgba(37, 99, 235, 0.12);
+        }
+
+        #backToTop {
+            display: none;
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 99;
+            background-color: var(--brand-blue);
+            color: white;
+            cursor: pointer;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: none;
+            box-shadow: 0 10px 20px rgba(37, 99, 235, 0.3);
+            transition: all 0.3s ease;
+        }
+        #backToTop:hover {
+            background-color: var(--brand-dark);
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 15px 25px rgba(30, 58, 138, 0.4);
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #f0f7ff 0%, #ffffff 50%, #eff6ff 100%);
+        }
+
+        input, select, textarea {
+            background-color: #ffffff !important;
+            color: #1e293b !important;
+            border: 1px solid #cbd5e1 !important;
+            transition: all 0.3s ease;
+        }
+        input:focus, select:focus, textarea:focus {
+            border-color: var(--brand-blue) !important;
+            box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15) !important;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+
+        @keyframes imageFloat {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-18px) rotate(0.5deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+        .premium-float-anim {
+            animation: imageFloat 3s ease-in-out infinite;
+            margin-top: -40px;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- ========================================== -->
+    <!-- MAIN PUBLIC WEBSITE VIEW (UNTOUCHED UI)    -->
+    <!-- ========================================== -->
+    <div id="public-website-view">
+        <nav class="fixed w-full z-[100] glass-nav border-b border-blue-50 transition-all duration-300">
+            <div class="container mx-auto px-4 md:px-6 py-3 flex justify-between items-center">
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="relative w-10 h-10 md:w-12 md:h-12 rounded-full overflow-hidden border-2 border-blue-500 bg-white flex items-center justify-center shadow-md group-hover:scale-105 transition-all">
+                        <img id="site-logo-nav" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAj7ZuYPMmHw4QL3Wc_rqtJwMLx1jHaaLxs1UcheJYY2LmnvJpRhtUrDfrdGQqfq7FdhQNBc8prZlza_9R2gacx5FzE8B4MOF1EbOopkBnCkIUn1gU2oXLAx62OEoJg6jMWu-JxFzPboo2ris0LEmm_3nlTB1tLcetMGtm558uNfWxaBvj64AVSZ0h1bc/s16000/685256823_828503786966907_1670548691560376494_n-modified.png" 
+                             alt="Logo" class="w-full h-full object-contain" onerror="this.src='https://placehold.co/100x100/2563eb/ffffff?text=AG'">
+                    </div>
+                    <div class="flex flex-col">
+                        <span id="site-brand-nav" class="text-xl md:text-2xl font-black text-blue-700 tracking-tight leading-none group-hover:text-blue-800 transition">Ads Global Agency</span>
+                        <span class="text-[10px] text-slate-500 tracking-wider uppercase font-bold mt-1"></span>
+                    </div>
+                </a>
+                
+                <div class="hidden lg:flex items-center space-x-8 font-bold text-slate-700">
+                    <a href="#home" class="hover:text-blue-600 transition">হোম</a>
+                    <a href="#why-us" class="hover:text-blue-600 transition">কেন আমরা</a>
+                    <a href="#portfolio" class="hover:text-blue-600 transition">পোর্টফোলিও</a>
+                    <a href="#pricing" class="hover:text-blue-600 transition">প্যাকেজ</a>
+                    <a href="#contact" class="bg-blue-600 text-white px-6 py-2.5 rounded-full hover:bg-blue-700 transition shadow-md hover:shadow-lg hover:shadow-blue-100 transform active:scale-95">শুরু করুন</a>
+                </div>
+
+                <button id="mobile-menu-btn" class="lg:hidden text-slate-700 focus:outline-none p-2 rounded-lg hover:bg-slate-100" aria-label="Toggle Menu">
+                    <i class="fas fa-bars text-2xl" id="menu-icon"></i>
+                </button>
+            </div>
+
+            <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-100 bg-white/95 backdrop-blur-md px-4 py-6 space-y-4 shadow-xl">
+                <a href="#home" class="mobile-link block py-2 text-slate-700 hover:text-blue-600 font-bold border-b border-slate-50">হোম</a>
+                <a href="#why-us" class="mobile-link block py-2 text-slate-700 hover:text-blue-600 font-bold border-b border-slate-50">কেন আমরা</a>
+                <a href="#portfolio" class="mobile-link block py-2 text-slate-700 hover:text-blue-600 font-bold border-b border-slate-50">পোর্টফোলিও</a>
+                <a href="#pricing" class="mobile-link block py-2 text-slate-700 hover:text-blue-600 font-bold border-b border-slate-50">প্যাকেজ</a>
+                <a href="#contact" class="mobile-link block text-center bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-blue-700 shadow-md">শুরু করুন</a>
+            </div>
+        </nav>
+
+        <section id="home" class="gradient-bg pt-36 pb-24 overflow-hidden min-h-screen flex items-center">
+            <div class="container mx-auto px-4 md:px-6 grid lg:grid-cols-2 gap-12 items-center">
+                <div class="reveal active">
+                    <span id="hero-badge" class="inline-flex items-center gap-2 px-4 py-1.5 bg-blue-50 text-blue-700 rounded-full text-sm font-bold mb-6 border border-blue-100">
+                        <span class="flex h-2.5 w-2.5 relative">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-blue-600"></span>
+                        </span>
+                        <span id="hero-badge-text">🏆 বাংলাদেশের বিশ্বস্ত ডিজিটাল পার্টনার</span>
+                    </span>
+                    
+                    <h1 id="hero-title" class="text-4xl md:text-6xl font-black leading-tight text-slate-900 mb-6 tracking-tight">
+                        আপনার ব্যবসার <span class="text-blue-600 relative inline-block">সেলস বাড়বে <span class="absolute bottom-1 left-0 w-full h-2 bg-blue-100 -z-10 rounded"></span></span> <br>নিশ্চিত ইনভেস্টমেন্টে!
+                    </h1>
+                    
+                    <p id="hero-subtitle" class="text-base md:text-lg text-slate-600 mb-8 leading-relaxed max-w-xl">
+                        Ads Global Agency শুধু Ads Run করে না, Data-Driven Strategy ও সঠিক Targeting-এর মাধ্যমে আপনার ব্যবসার জন্য বাস্তব ফলাফল নিশ্চিত করে। 🚀
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#pricing" class="bg-blue-600 text-white px-8 py-4 rounded-2xl font-bold text-lg hover:shadow-xl hover:shadow-blue-200 hover:bg-blue-700 transition transform active:scale-95 flex items-center gap-2">
+                            প্যাকেজ দেখুন <i class="fas fa-arrow-right text-sm"></i>
+                        </a>
+                        <a id="hero-wa-btn" href="https://wa.me/8801324311078" target="_blank" class="border-2 border-slate-200 px-8 py-4 rounded-2xl font-bold text-lg hover:border-blue-600 hover:bg-slate-50 transition flex items-center gap-2 text-slate-700">
+                            <i class="fab fa-whatsapp text-green-500 text-xl"></i> ফ্রি পরামর্শ নিন
+                        </a>
+                    </div>
+
+                    <div class="mt-12 pt-8 border-t border-slate-100 flex items-center gap-8 text-slate-500">
+                        <div>
+                            <span id="stat-1-num" class="text-2xl font-black text-slate-800 block">১০০+</span>
+                            <span id="stat-1-label" class="text-xs font-semibold">সফল প্রজেক্ট</span>
+                        </div>
+                        <div class="border-l border-slate-200 h-8"></div>
+                        <div>
+                            <span id="stat-2-num" class="text-2xl font-black text-slate-800 block">৯৫%</span>
+                            <span id="stat-2-label" class="text-xs font-semibold">কাস্টমার স্যাটিসফ্যাকশন</span>
+                        </div>
+                        <div class="border-l border-slate-200 h-8"></div>
+                        <div>
+                            <span id="stat-3-num" class="text-2xl font-black text-slate-800 block">৩ গুণ</span>
+                            <span id="stat-3-label" class="text-xs font-semibold">সেলস গ্রোথ</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="reveal lg:block lg:-mt-12">
+                    <div class="relative premium-float-anim mx-auto max-w-lg lg:max-w-none">
+                        <div class="absolute -top-10 -left-10 w-64 h-64 bg-blue-200 rounded-full filter blur-3xl opacity-40"></div>
+                        <div class="absolute -bottom-10 -right-10 w-64 h-64 bg-indigo-200 rounded-full filter blur-3xl opacity-40"></div>
+                        <img id="hero-image" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjo-y0WNEMKPylfb4zvufyRcAWzka9bFdpQFAkHFJCG5Vne-Sa8CAs17K9ov6nZtFcO6R0UidDgi3PtzZ1uIMc7n1P3nvreV0_unKH_9n6ceXlrUJasrFt_ziolNhEMpdT-SyDMjwy43-ksqe2sDtPcP_t79NwCjNgFO2V6_olgms8Svp6H5AwBRSChLQ/s16000/ChatGPT%20Image%20May%2016,%202026,%2008_56_48%20AM.png" 
+                             alt="Premium Facebook Marketing Strategy Setup" 
+                             class="rounded-3xl shadow-2xl relative z-10 w-full h-auto object-cover border-4 border-white"
+                             onerror="this.src='https://placehold.co/600x450/2563eb/ffffff?text=Ads+Global+Agency+Expert'">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="why-us" class="py-24 bg-slate-50">
+            <div class="container mx-auto px-4 md:px-6">
+                <div class="text-center mb-16 reveal">
+                    <span class="text-sm font-bold text-blue-600 tracking-wider uppercase bg-blue-50 px-3 py-1.5 rounded-full">আমাদের বিশেষত্ব</span>
+                    <h2 id="why-title" class="text-3xl md:text-5xl font-black text-slate-900 mt-3 mb-4">আমরা কেন অন্যদের থেকে আলাদা?</h2>
+                    <div class="w-16 h-1 bg-blue-600 mx-auto rounded-full mb-6"></div>
+                    <p id="why-subtitle" class="text-slate-500 max-w-xl mx-auto">সঠিক স্ট্র্যাটেজি এবং উন্নত টেকনোলজি ব্যবহার করে আমরা আপনার ব্যবসার সাফল্য নিশ্চিত করি।</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="premium-card p-8 rounded-3xl border border-slate-100 flex flex-col items-start reveal">
+                        <div class="w-14 h-14 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center text-xl mb-6">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3 id="why-card1-title" class="text-xl font-bold text-slate-800 mb-3">লেজার টার্গেটেড অডিয়েন্স</h3>
+                        <p id="why-card1-desc" class="text-slate-600 leading-relaxed">আমরা শুধু রিচ বাড়াই না, আপনার প্রোডাক্ট কেনার জন্য যারা আগ্রহী ঠিক তাদের কাছেই বিজ্ঞাপন পৌঁছে দেই।</p>
+                    </div>
+
+                    <div class="premium-card p-8 rounded-3xl border border-slate-100 flex flex-col items-start reveal">
+                        <div class="w-14 h-14 bg-indigo-100 text-indigo-600 rounded-2xl flex items-center justify-center text-xl mb-6">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3 id="why-card2-title" class="text-xl font-bold text-slate-800 mb-3">সম্পূর্ণ সেলস অপ্টিমাইজেশন</h3>
+                        <p id="why-card2-desc" class="text-slate-600 leading-relaxed">আপনার বিজ্ঞাপনটির গুণমান বাড়াতে আমরা রেগুলার অ্যাড কপি এবং ক্যাম্পেইন মনিটরিং ও অপ্টিমাইজ করি।</p>
+                    </div>
+
+                    <div class="premium-card p-8 rounded-3xl border border-slate-100 flex flex-col items-start reveal">
+                        <div class="w-14 h-14 bg-green-100 text-green-600 rounded-2xl flex items-center justify-center text-xl mb-6">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <h3 id="why-card3-title" class="text-xl font-bold text-slate-800 mb-3">সার্বক্ষণিক সাপোর্ট</h3>
+                        <p id="why-card3-desc" class="text-slate-600 leading-relaxed">আপনার ক্যাম্পেইন কীভাবে চলছে, কত মেসেজ আসছে, সম্পূর্ণ রিপোর্টিং এবং ডেডিকেটেড ম্যানেজার সাপোর্ট পাবেন ২৪/৭।</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="py-24 bg-white">
+            <div class="container mx-auto px-4 md:px-6 text-center">
+                <div class="mb-12 reveal">
+                    <span class="text-sm font-bold text-blue-600 tracking-wider uppercase bg-blue-50 px-3 py-1.5 rounded-full">আমাদের কাজ ও অর্জন</span>
+                    <h2 id="portfolio-title" class="text-3xl md:text-5xl font-black text-slate-900 mt-3 mb-4">রিসেন্ট পোর্টফোলিও ও কেস স্টাডি</h2>
+                    <div class="w-16 h-1 bg-blue-600 mx-auto rounded-full mb-6"></div>
+                    <p id="portfolio-subtitle" class="text-slate-500 max-w-xl mx-auto mb-10">আমাদের সর্বশেষ সফল ফেসবুক ক্যাম্পেইন এবং ব্যবসায়িক কেস স্টাডিগুলো দেখতে নিচের বাটনে ক্লিক করুন।</p>
+                    
+                    <button onclick="openPortfolioList()" class="inline-flex items-center gap-3 bg-blue-600 text-white px-10 py-5 rounded-2xl font-black text-xl hover:bg-blue-700 shadow-xl shadow-blue-100 transition transform hover:-translate-y-1 active:scale-95">
+                        <i class="fas fa-folder-open"></i> সব পোর্টফোলিও দেখুন
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <div id="portfolioListModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-[150] hidden flex items-center justify-center p-4">
+            <div class="bg-white rounded-[2.5rem] w-full max-w-6xl max-h-[85vh] overflow-y-auto shadow-2xl border border-slate-100 reveal active">
+                <div class="p-6 md:p-8 border-b border-slate-100 flex justify-between items-center sticky top-0 bg-white z-10">
+                    <div>
+                        <h3 class="text-2xl font-black text-slate-900">আমাদের সফল প্রজেক্টসমূহ</h3>
+                        <p class="text-sm text-slate-500">Ads Global Agency-র লাইভ কেস স্টাডি</p>
+                    </div>
+                    <button onclick="closePortfolioList()" class="w-12 h-12 rounded-full bg-slate-100 text-slate-700 flex items-center justify-center hover:bg-red-50 hover:text-red-600 transition">
+                        <i class="fas fa-times text-xl"></i>
+                    </button>
+                </div>
+                <div id="portfolio-container" class="p-6 md:p-8 grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                </div>
+            </div>
+        </div>
+
+        <div id="portfolioDetailModal" class="fixed inset-0 bg-slate-900/80 backdrop-blur-md z-[200] hidden flex items-center justify-center p-4">
+            <div class="bg-white rounded-[2.5rem] w-full max-w-3xl max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-100 relative">
+                <button onclick="closePortfolioDetail()" class="absolute top-6 right-6 w-12 h-12 rounded-full bg-slate-900 text-white flex items-center justify-center hover:bg-red-600 transition z-50">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+                
+                <div id="portfolio-detail-content" class="p-6 md:p-10">
+                </div>
+            </div>
+        </div>
+
+        <!-- Packages Section -->
+        <section id="pricing" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 id="pricing-title" class="text-4xl font-bold">Our Packages</h2>
+                    <p id="pricing-subtitle" class="text-gray-600 mt-3">Choose the best plan for your business</p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+
+                    <!-- Starter -->
+                    <div class="bg-white rounded-2xl shadow-lg p-8 border hover:shadow-2xl transition">
+                        <h3 id="pkg1-name" class="text-2xl font-bold mb-2">🚀 Starter</h3>
+                        <div id="pkg1-price" class="text-4xl font-bold text-blue-600 mb-4">৳৭৯৯</div>
+                        <p id="pkg1-days" class="mb-6 text-gray-500">7 Days</p>
+
+                        <ul id="pkg1-features" class="space-y-2">
+                            <li>✅ Campaign Setup</li>
+                            <li>✅ Audience Research</li>
+                            <li>✅ Pixel Checkup</li>
+                            <li>✅ 1 Campaign Management</li>
+                            <li>✅ Daily Monitoring</li>
+                            <li>✅ Daily Report</li>
+                            <li>✅ Basic Optimization</li>
+                            <li>✅ Messenger/WhatsApp Ads Support</li>
+                        </ul>
+                    </div>
+
+                    <!-- Growth -->
+                    <div class="bg-blue-600 text-white rounded-2xl shadow-xl p-8 scale-105">
+                        <h3 id="pkg2-name" class="text-2xl font-bold mb-2">🔥 Growth</h3>
+                        <div id="pkg2-price" class="text-4xl font-bold mb-4">৳১,৫০০</div>
+                        <p id="pkg2-days" class="mb-6">15 Days</p>
+
+                        <ul id="pkg2-features" class="space-y-2">
+                            <li>✅ Everything in Starter Package</li>
+                            <li>✅ Up to 3 Campaign Management</li>
+                            <li>✅ Retargeting Setup</li>
+                            <li>✅ A/B Testing</li>
+                            <li>✅ Advanced Optimization</li>
+                            <li>✅ Budget Optimization</li>
+                            <li>✅ Custom Audience Setup</li>
+                            <li>✅ Daily Report</li>
+                        </ul>
+                    </div>
+
+                    <!-- Premium -->
+                    <div class="bg-white rounded-2xl shadow-lg p-8 border hover:shadow-2xl transition">
+                        <h3 id="pkg3-name" class="text-2xl font-bold mb-2">👑 Premium</h3>
+                        <div id="pkg3-price" class="text-4xl font-bold text-blue-600 mb-4">৳৫,০০০</div>
+                        <p id="pkg3-days" class="mb-6 text-gray-500">30 Days</p>
+
+                        <ul id="pkg3-features" class="space-y-2">
+                            <li>✅ Everything in Growth Package</li>
+                            <li>✅ Multiple Campaign Management</li>
+                            <li>✅ Advanced Retargeting</li>
+                            <li>✅ Scaling Strategy</li>
+                            <li>✅ Competitor Analysis</li>
+                            <li>✅ Priority Support</li>
+                            <li>✅ Weekly Performance Analysis</li>
+                            <li>✅ Daily Report</li>
+                            <li>✅ Full Funnel Ad Strategy</li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <div id="pricing-notes" class="text-center mt-10 text-gray-600">
+                    <p>📌 Ad Budget Not Included</p>
+                    <p>📌 Meta Ads Management Service Only</p>
+                    <p>📌 Results Depend On Budget, Offer & Business Type</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-24 bg-slate-900 text-white relative overflow-hidden">
+            <div class="absolute top-1/4 left-0 w-80 h-80 bg-blue-600 rounded-full filter blur-3xl opacity-10"></div>
+            <div class="absolute bottom-1/4 right-0 w-80 h-80 bg-blue-500 rounded-full filter blur-3xl opacity-10"></div>
+
+            <div class="container mx-auto px-4 md:px-6 grid lg:grid-cols-2 gap-16 relative z-10">
+                <div class="reveal">
+                    <span class="text-sm font-bold text-blue-400 tracking-wider uppercase bg-blue-950 px-3 py-1.5 rounded-full border border-blue-900 inline-block mb-4">দ্রুত যোগাযোগ</span>
+                    <h2 id="contact-title" class="text-4xl font-black mb-8 leading-tight">আপনার ব্যবসাকে বড় করার সঠিক সময় এখনই!</h2>
+                    <p id="contact-subtitle" class="text-slate-400 mb-10 text-lg leading-relaxed">
+                        সরাসরি কথা বলতে বা ফ্রিতে কোনো বিষয়ে পরামর্শ করতে আমাদের কল দিতে পারেন অথবা বুকিং ফর্মটি ফিলাপ করুন। আমাদের টিম দ্রুত যোগাযোগ করবে।
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4 bg-slate-800/80 p-5 rounded-2xl border border-slate-700/80 hover:border-blue-500/50 transition duration-300">
+                            <div class="w-12 h-12 bg-blue-600/20 text-blue-400 rounded-xl flex items-center justify-center text-xl">
+                                <i class="fas fa-phone-volume"></i>
+                            </div>
+                            <div>
+                                <p id="contact1-name" class="text-xs text-slate-400">জুনায়েদ হক (Junaid Haque)</p>
+                                <a id="contact1-phone" href="tel:+8801324311078" class="text-lg font-bold hover:text-blue-400 transition">+880 1324-311078</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center gap-4 bg-slate-800/80 p-5 rounded-2xl border border-slate-700/80 hover:border-blue-500/50 transition duration-300">
+                            <div class="w-12 h-12 bg-blue-600/20 text-blue-400 rounded-xl flex items-center justify-center text-xl">
+                                <i class="fas fa-phone-volume"></i>
+                            </div>
+                            <div>
+                                <p id="contact2-name" class="text-xs text-slate-400">মাহমুদ বিন মোস্তফা (Mahmud Bin Mostafa)</p>
+                                <a id="contact2-phone" href="tel:+8801885912204" class="text-lg font-bold hover:text-blue-400 transition">+880 1885-912204</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-12">
+                        <p class="text-sm text-slate-400 mb-4 font-bold">সোশ্যাল মিডিয়ায় আমাদের ফলো করুন:</p>
+                        <div class="flex gap-4">
+                            <a id="social-fb" href="https://www.facebook.com/adsglobalagency" target="_blank" class="w-12 h-12 rounded-xl bg-slate-800 hover:bg-blue-600 text-white flex items-center justify-center text-xl transition transform hover:-translate-y-1" aria-label="Facebook Page">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a id="social-wa" href="https://wa.me/8801324311078" target="_blank" class="w-12 h-12 rounded-xl bg-slate-800 hover:bg-green-600 text-white flex items-center justify-center text-xl transition transform hover:-translate-y-1" aria-label="WhatsApp Chat">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal">
+                    <div class="bg-white p-8 md:p-10 rounded-[2.5rem] shadow-2xl text-slate-900 border border-blue-50">
+                        <h3 class="text-2xl font-black mb-2 text-center text-blue-700">বুকিং করতে ফরম পূরণ করুন</h3>
+                        <p class="text-center text-slate-500 text-sm mb-8">ক্যাম্পেইনের জন্য ফর্ম সাবমিট করুন, আমরা ২৪ ঘণ্টার মধ্যে কনফার্ম করব।</p>
+                        
+                        <form id="adsForm" class="space-y-5">
+                            <div>
+                                <label class="block text-sm font-bold mb-2 text-slate-700">আপনার নাম</label>
+                                <input type="text" name="name" required placeholder="নাম লিখুন" class="w-full px-5 py-4 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold mb-2 text-slate-700">ফোন নাম্বার</label>
+                                <input type="tel" name="phone" required placeholder="আপনার অ্যাক্টিভ নাম্বার" class="w-full px-5 py-4 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold mb-2 text-slate-700">প্যাকেজ নির্বাচন করুন</label>
+                                <select name="package" id="packageSelect" class="w-full px-5 py-4 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none font-bold">
+                                    <option>৭ দিন - ৭৯৯ টাকা</option>
+                                    <option selected>১৫ দিন - ১,৫০০ টাকা (Best Value)</option>
+                                    <option>৩০ দিন - ৫,০০০ টাকা</option>
+                                </select>
+                            </div>
+                            <button type="submit" id="submitBtn" class="w-full bg-blue-600 text-white py-4 rounded-xl font-black text-lg hover:bg-blue-700 transition transform hover:scale-[1.01] active:scale-95 shadow-lg shadow-blue-100 flex items-center justify-center gap-3">
+                                <i class="fas fa-paper-plane"></i> মেসেজ পাঠান
+                            </button>
+                            
+                            <div id="successMsg" class="hidden mt-4 p-4 bg-green-50 text-green-700 border border-green-200 font-bold rounded-2xl text-center flex items-center gap-2 justify-center">
+                                <i class="fas fa-check-circle"></i> <span>আপনার মেসেজটি সফলভাবে পেয়েছি! দ্রুতই আপনার সাথে কথা হবে।</span>
+                            </div>
+                            <div id="errorMsg" class="hidden mt-4 p-4 bg-red-50 text-red-700 border border-red-200 font-bold rounded-2xl text-center flex items-center gap-2 justify-center">
+                                <i class="fas fa-exclamation-triangle"></i> <span>কোনো সমস্যা হয়েছে! আবার চেষ্টা করুন অথবা সরাসরি কল দিন।</span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="bg-white py-12 border-t border-slate-100 text-center">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col items-center gap-4 mb-6">
+                    <div class="w-14 h-14 rounded-full overflow-hidden border border-slate-200 flex items-center justify-center bg-slate-50">
+                        <img id="site-logo-footer" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAj7ZuYPMmHw4QL3Wc_rqtJwMLx1jHaaLxs1UcheJYY2LmnvJpRhtUrDfrdGQqfq7FdhQNBc8prZlza_9R2gacx5FzE8B4MOF1EbOopkBnCkIUn1gU2oXLAx62OEoJg6jMWu-JxFzPboo2ris0LEmm_3nlTB1tLcetMGtm558uNfWxaBvj64AVSZ0h1bc/s16000/685256823_828503786966907_1670548691560376494_n-modified.png" 
+                             alt="Footer Logo" class="w-full h-full object-contain" onerror="this.src='https://placehold.co/100x100/2563eb/ffffff?text=AG'">
+                    </div>
+                    <h2 id="site-brand-footer" class="text-2xl font-black text-blue-700">Ads Global Agency</h2>
+                </div>
+                <p id="footer-copyright" class="text-slate-500 font-medium mb-2">© ২০২৬ Ads Global Agency. সর্বস্বত্ব সংরক্ষিত।</p>
+                <p id="footer-tagline" class="text-slate-400 text-xs">এক্সপার্ট টিম দ্বারা পরিচালিত একটি প্রিমিয়াম মার্কেটিং এজেন্সি।</p>
+            </div>
+        </footer>
+
+        <button id="backToTop" title="উপরে যান" aria-label="Back to Top">
+            <i class="fas fa-chevron-up"></i>
+        </button>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- ADMIN PANEL VIEW (HIDDEN BY DEFAULT)       -->
+    <!-- ========================================== -->
+    <div id="admin-panel-view" class="hidden min-h-screen bg-slate-100">
+        
+        <!-- Admin Login Screen -->
+        <div id="admin-login-screen" class="min-h-screen flex items-center justify-center p-4 bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900">
+            <div class="bg-white rounded-3xl shadow-2xl w-full max-w-md p-8 md:p-10 border border-slate-100">
+                <div class="text-center mb-8">
+                    <div class="w-16 h-16 rounded-2xl bg-blue-600 text-white flex items-center justify-center text-2xl mx-auto mb-4 shadow-lg shadow-blue-200">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h2 class="text-2xl font-black text-slate-900">Admin Panel Login</h2>
+                    <p class="text-sm text-slate-500 mt-1">Ads Global Agency কন্ট্রোল সেন্টার</p>
+                </div>
+
+                <form id="adminLoginForm" class="space-y-5">
+                    <div>
+                        <label class="block text-sm font-bold text-slate-700 mb-1.5">Username</label>
+                        <div class="relative">
+                            <i class="fas fa-user absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                            <input type="text" id="loginUsername" required placeholder="ইউজারনেম লিখুন" class="w-full pl-11 pr-4 py-3.5 rounded-xl outline-none font-medium">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-slate-700 mb-1.5">Password</label>
+                        <div class="relative">
+                            <i class="fas fa-lock absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                            <input type="password" id="loginPassword" required placeholder="পাসওয়ার্ড লিখুন" class="w-full pl-11 pr-4 py-3.5 rounded-xl outline-none font-medium">
+                        </div>
+                    </div>
+
+                    <div id="loginErrorMsg" class="hidden p-3 bg-red-50 border border-red-200 text-red-600 text-sm font-bold rounded-xl text-center">
+                        ভুল ইউজারনেম অথবা পাসওয়ার্ড!
+                    </div>
+
+                    <button type="submit" class="w-full bg-blue-600 text-white py-3.5 rounded-xl font-bold text-lg hover:bg-blue-700 transition shadow-lg shadow-blue-200 flex items-center justify-center gap-2">
+                        <i class="fas fa-sign-in-alt"></i> লগইন করুন
+                    </button>
+                </form>
+
+                <div class="mt-6 pt-5 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+                    <span>Default: <strong class="text-slate-700">admin</strong> / <strong class="text-slate-700">admin123</strong></span>
+                    <button onclick="exitAdminMode()" class="text-blue-600 font-bold hover:underline">← ওয়েবসাইটে ফিরুন</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Admin Dashboard Screen -->
+        <div id="admin-dashboard-screen" class="hidden min-h-screen flex flex-col md:flex-row">
+            <!-- Sidebar -->
+            <aside class="w-full md:w-72 bg-slate-900 text-white flex flex-col justify-between shrink-0">
+                <div>
+                    <div class="p-6 border-b border-slate-800 flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-blue-600 flex items-center justify-center font-black text-lg">AG</div>
+                            <div>
+                                <h1 class="font-black text-lg leading-none">Admin Panel</h1>
+                                <span id="current-admin-badge" class="text-xs text-blue-400 font-semibold">Logged in as: admin</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <nav class="p-4 space-y-2">
+                        <button onclick="switchAdminTab('content')" id="tab-btn-content" class="admin-tab-btn w-full flex items-center gap-3 px-4 py-3.5 rounded-xl font-bold text-left bg-blue-600 text-white transition">
+                            <i class="fas fa-edit w-5"></i> ওয়েবসাইট এডিট (Content)
+                        </button>
+                        <button onclick="switchAdminTab('packages')" id="tab-btn-packages" class="admin-tab-btn w-full flex items-center gap-3 px-4 py-3.5 rounded-xl font-bold text-left text-slate-300 hover:bg-slate-800 transition">
+                            <i class="fas fa-box-open w-5"></i> প্যাকেজ ম্যানেজমেন্ট
+                        </button>
+                        <button onclick="switchAdminTab('portfolio')" id="tab-btn-portfolio" class="admin-tab-btn w-full flex items-center gap-3 px-4 py-3.5 rounded-xl font-bold text-left text-slate-300 hover:bg-slate-800 transition">
+                            <i class="fas fa-briefcase w-5"></i> পোর্টফোলিও অ্যাড ও এডিট
+                        </button>
+                        <button onclick="switchAdminTab('bookings')" id="tab-btn-bookings" class="admin-tab-btn w-full flex items-center gap-3 px-4 py-3.5 rounded-xl font-bold text-left text-slate-300 hover:bg-slate-800 transition">
+                            <i class="fas fa-envelope-open-text w-5"></i> কাস্টমার বুকিং লিস্ট
+                        </button>
+                        <button onclick="switchAdminTab('admins')" id="tab-btn-admins" class="admin-tab-btn w-full flex items-center gap-3 px-4 py-3.5 rounded-xl font-bold text-left text-slate-300 hover:bg-slate-800 transition">
+                            <i class="fas fa-users-cog w-5"></i> অ্যাডমিন ও পাসওয়ার্ড
+                        </button>
+                    </nav>
+                </div>
+
+                <div class="p-4 border-t border-slate-800 space-y-2">
+                    <button onclick="exitAdminMode()" class="w-full flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold text-sm transition">
+                        <i class="fas fa-globe"></i> লাইভ ওয়েবসাইট দেখুন
+                    </button>
+                    <button onclick="adminLogout()" class="w-full flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-red-600/20 hover:bg-red-600 text-red-400 hover:text-white font-bold text-sm transition">
+                        <i class="fas fa-sign-out-alt"></i> লগআউট
+                    </button>
+                </div>
+            </aside>
+
+            <!-- Main Content Area -->
+            <main class="flex-1 p-6 md:p-10 overflow-y-auto max-h-screen">
+                
+                <!-- Toast Notification -->
+                <div id="admin-toast" class="fixed top-6 right-6 z-[300] hidden bg-slate-900 text-white px-6 py-4 rounded-2xl shadow-2xl border border-slate-700 flex items-center gap-3 font-bold">
+                    <i class="fas fa-check-circle text-green-400 text-xl"></i>
+                    <span id="admin-toast-msg">পরিবর্তন সেভ হয়েছে!</span>
+                </div>
+
+                <!-- TAB 1: WEBSITE CONTENT EDITOR -->
+                <div id="admin-tab-content" class="admin-tab-panel space-y-8 max-w-4xl">
+                    <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 pb-5">
+                        <div>
+                            <h2 class="text-2xl font-black text-slate-900">ওয়েবসাইটের লেখা ও ছবি পরিবর্তন</h2>
+                            <p class="text-sm text-slate-500">এখান থেকে পরিবর্তন করে সেভ করলে সাথে সাথে মেইন ওয়েবসাইটে আপডেট হয়ে যাবে।</p>
+                        </div>
+                        <button onclick="saveSiteSettings()" class="bg-blue-600 text-white px-6 py-3 rounded-xl font-bold hover:bg-blue-700 shadow-lg shadow-blue-200 flex items-center gap-2">
+                            <i class="fas fa-save"></i> সব পরিবর্তন সেভ করুন
+                        </button>
+                    </div>
+
+                    <!-- Brand & Logo -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 space-y-4">
+                        <h3 class="text-lg font-black text-blue-700 border-b pb-2">১. ব্র্যান্ড ও লোগো সেটিংস</h3>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">এজেন্সির নাম</label>
+                                <input type="text" id="edit-brandName" class="w-full px-4 py-3 rounded-xl">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">লোগো ইমেজ লিংক (URL)</label>
+                                <input type="text" id="edit-logoUrl" class="w-full px-4 py-3 rounded-xl">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hero Section -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 space-y-4">
+                        <h3 class="text-lg font-black text-blue-700 border-b pb-2">২. হোম (Hero) সেকশন</h3>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">টপ ব্যাজ লেখা</label>
+                                <input type="text" id="edit-heroBadge" class="w-full px-4 py-3 rounded-xl">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">হিরো ব্যানার ছবি (URL)</label>
+                                <input type="text" id="edit-heroImage" class="w-full px-4 py-3 rounded-xl">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 mb-1">মেইন হেডলাইন (HTML সাপোর্টেড)</label>
+                            <textarea id="edit-heroTitle" rows="2" class="w-full px-4 py-3 rounded-xl"></textarea>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 mb-1">সাব-হেডলাইন বিবরণ</label>
+                            <textarea id="edit-heroSubtitle" rows="2" class="w-full px-4 py-3 rounded-xl"></textarea>
+                        </div>
+                        <div class="grid grid-cols-2 md:grid-cols-3 gap-4 pt-2">
+                            <div class="bg-slate-50 p-3 rounded-xl">
+                                <label class="block text-xs font-bold text-slate-500 mb-1">স্ট্যাটাস ১ সংখ্যা ও নাম</label>
+                                <input type="text" id="edit-stat1Num" class="w-full px-3 py-2 rounded-lg mb-2" placeholder="১০০+">
+                                <input type="text" id="edit-stat1Label" class="w-full px-3 py-2 rounded-lg" placeholder="সফল প্রজেক্ট">
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-xl">
+                                <label class="block text-xs font-bold text-slate-500 mb-1">স্ট্যাটাস ২ সংখ্যা ও নাম</label>
+                                <input type="text" id="edit-stat2Num" class="w-full px-3 py-2 rounded-lg mb-2" placeholder="৯৫%">
+                                <input type="text" id="edit-stat2Label" class="w-full px-3 py-2 rounded-lg" placeholder="কাস্টমার স্যাটিসফ্যাকশন">
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-xl">
+                                <label class="block text-xs font-bold text-slate-500 mb-1">স্ট্যাটাস ৩ সংখ্যা ও নাম</label>
+                                <input type="text" id="edit-stat3Num" class="w-full px-3 py-2 rounded-lg mb-2" placeholder="৩ গুণ">
+                                <input type="text" id="edit-stat3Label" class="w-full px-3 py-2 rounded-lg" placeholder="সেলস গ্রোথ">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Why Us Section -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 space-y-4">
+                        <h3 class="text-lg font-black text-blue-700 border-b pb-2">৩. কেন আমরা (Why Us) সেকশন</h3>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">সেকশন টাইটেল</label>
+                                <input type="text" id="edit-whyTitle" class="w-full px-4 py-3 rounded-xl">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">সেকশন সাবটাইটেল</label>
+                                <input type="text" id="edit-whySubtitle" class="w-full px-4 py-3 rounded-xl">
+                            </div>
+                        </div>
+                        <div class="grid md:grid-cols-3 gap-4">
+                            <div class="bg-slate-50 p-4 rounded-xl space-y-2">
+                                <span class="text-xs font-black text-blue-600">কার্ড ১</span>
+                                <input type="text" id="edit-whyCard1Title" class="w-full px-3 py-2 rounded-lg">
+                                <textarea id="edit-whyCard1Desc" rows="3" class="w-full px-3 py-2 rounded-lg text-sm"></textarea>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl space-y-2">
+                                <span class="text-xs font-black text-blue-600">কার্ড ২</span>
+                                <input type="text" id="edit-whyCard2Title" class="w-full px-3 py-2 rounded-lg">
+                                <textarea id="edit-whyCard2Desc" rows="3" class="w-full px-3 py-2 rounded-lg text-sm"></textarea>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl space-y-2">
+                                <span class="text-xs font-black text-blue-600">কার্ড ৩</span>
+                                <input type="text" id="edit-whyCard3Title" class="w-full px-3 py-2 rounded-lg">
+                                <textarea id="edit-whyCard3Desc" rows="3" class="w-full px-3 py-2 rounded-lg text-sm"></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact & Social Links -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 space-y-4">
+                        <h3 class="text-lg font-black text-blue-700 border-b pb-2">৪. যোগাযোগ ও সোশ্যাল মিডিয়া</h3>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">কন্টাক্ট টাইটেল</label>
+                                <input type="text" id="edit-contactTitle" class="w-full px-4 py-3 rounded-xl">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">কন্টাক্ট বিবরণ</label>
+                                <input type="text" id="edit-contactSubtitle" class="w-full px-4 py-3 rounded-xl">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">প্রতিনিধি ১ নাম</label>
+                                <input type="text" id="edit-contact1Name" class="w-full px-4 py-3 rounded-xl">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">প্রতিনিধি ১ ফোন নাম্বার</label>
+                                <input type="text" id="edit-contact1Phone" class="w-full px-4 py-3 rounded-xl">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">প্রতিনিধি ২ নাম</label>
+                                <input type="text" id="edit-contact2Name" class="w-full px-4 py-3 rounded-xl">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">প্রতিনিধি ২ ফোন নাম্বার</label>
+                                <input type="text" id="edit-contact2Phone" class="w-full px-4 py-3 rounded-xl">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">Facebook Page লিংক</label>
+                                <input type="text" id="edit-fbUrl" class="w-full px-4 py-3 rounded-xl">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">WhatsApp লিংক (যেমন: https://wa.me/88013...)</label>
+                                <input type="text" id="edit-waUrl" class="w-full px-4 py-3 rounded-xl">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">ফুটার কপিরাইট লেখা</label>
+                                <input type="text" id="edit-footerCopy" class="w-full px-4 py-3 rounded-xl">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">ফুটার ট্যাগলাইন</label>
+                                <input type="text" id="edit-footerTag" class="w-full px-4 py-3 rounded-xl">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 2: PACKAGES EDITOR -->
+                <div id="admin-tab-packages" class="admin-tab-panel hidden space-y-8 max-w-5xl">
+                    <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 pb-5">
+                        <div>
+                            <h2 class="text-2xl font-black text-slate-900">প্যাকেজ ও প্রাইসিং পরিবর্তন</h2>
+                            <p class="text-sm text-slate-500">তিনটি প্যাকেজের নাম, দাম, মেয়াদ এবং ফিচারগুলো পরিবর্তন করুন (প্রতি লাইনে একটি ফিচার লিখুন)।</p>
+                        </div>
+                        <button onclick="saveSiteSettings()" class="bg-blue-600 text-white px-6 py-3 rounded-xl font-bold hover:bg-blue-700 shadow-lg shadow-blue-200 flex items-center gap-2">
+                            <i class="fas fa-save"></i> প্যাকেজ সেভ করুন
+                        </button>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <!-- Package 1 -->
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 space-y-3">
+                            <span class="px-3 py-1 bg-slate-100 text-slate-700 text-xs font-black rounded-full">প্যাকেজ ১ (Starter)</span>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">প্যাকেজের নাম</label>
+                                <input type="text" id="edit-pkg1Name" class="w-full px-3 py-2 rounded-lg">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">দাম (Price)</label>
+                                <input type="text" id="edit-pkg1Price" class="w-full px-3 py-2 rounded-lg">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">সময়কাল (Duration)</label>
+                                <input type="text" id="edit-pkg1Days" class="w-full px-3 py-2 rounded-lg">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">ফিচারসমূহ (প্রতি লাইনে ১টি)</label>
+                                <textarea id="edit-pkg1Features" rows="8" class="w-full px-3 py-2 rounded-lg text-sm"></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Package 2 -->
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border-2 border-blue-500 space-y-3">
+                            <span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs font-black rounded-full">প্যাকেজ ২ (Growth - Highlighted)</span>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">প্যাকেজের নাম</label>
+                                <input type="text" id="edit-pkg2Name" class="w-full px-3 py-2 rounded-lg">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">দাম (Price)</label>
+                                <input type="text" id="edit-pkg2Price" class="w-full px-3 py-2 rounded-lg">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">সময়কাল (Duration)</label>
+                                <input type="text" id="edit-pkg2Days" class="w-full px-3 py-2 rounded-lg">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">ফিচারসমূহ (প্রতি লাইনে ১টি)</label>
+                                <textarea id="edit-pkg2Features" rows="8" class="w-full px-3 py-2 rounded-lg text-sm"></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Package 3 -->
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 space-y-3">
+                            <span class="px-3 py-1 bg-slate-100 text-slate-700 text-xs font-black rounded-full">প্যাকেজ ৩ (Premium)</span>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">প্যাকেজের নাম</label>
+                                <input type="text" id="edit-pkg3Name" class="w-full px-3 py-2 rounded-lg">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">দাম (Price)</label>
+                                <input type="text" id="edit-pkg3Price" class="w-full px-3 py-2 rounded-lg">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">সময়কাল (Duration)</label>
+                                <input type="text" id="edit-pkg3Days" class="w-full px-3 py-2 rounded-lg">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">ফিচারসমূহ (প্রতি লাইনে ১টি)</label>
+                                <textarea id="edit-pkg3Features" rows="8" class="w-full px-3 py-2 rounded-lg text-sm"></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 space-y-3">
+                        <h3 class="text-md font-black text-slate-800">বুকিং ফর্মের ড্রপডাউন অপশনসমূহ (প্রতি লাইনে ১টি)</h3>
+                        <textarea id="edit-bookingOptions" rows="3" class="w-full px-4 py-3 rounded-xl font-bold"></textarea>
+                    </div>
+                </div>
+
+                <!-- TAB 3: PORTFOLIO MANAGER -->
+                <div id="admin-tab-portfolio" class="admin-tab-panel hidden space-y-8 max-w-5xl">
+                    <div class="border-b border-slate-200 pb-5">
+                        <h2 class="text-2xl font-black text-slate-900">পোর্টফোলিও ও কেস স্টাডি ম্যানেজার</h2>
+                        <p class="text-sm text-slate-500">নতুন পোর্টফোলিও যুক্ত করুন অথবা পুরোনো পোর্টফোলিও ডিলিট করুন।</p>
+                    </div>
+
+                    <!-- Add New Portfolio Form -->
+                    <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-200">
+                        <h3 class="text-lg font-black text-blue-700 mb-4"><i class="fas fa-plus-circle"></i> নতুন পোর্টফোলিও যুক্ত করুন</h3>
+                        <form id="addPortfolioForm" class="space-y-4">
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-600 mb-1">প্রজেক্ট টাইটেল</label>
+                                    <input type="text" id="newPortTitle" required placeholder="যেমন: ই-কমার্স কাপড়ের ব্যবসায় ৩ লাখ টাকার সেলস" class="w-full px-4 py-3 rounded-xl">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-600 mb-1">ক্যাটাগরি</label>
+                                    <input type="text" id="newPortCategory" required placeholder="যেমন: Fashion & Clothing" class="w-full px-4 py-3 rounded-xl">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">ছবির লিংক (Image URL)</label>
+                                <input type="url" id="newPortImage" required placeholder="https://example.com/image.jpg" class="w-full px-4 py-3 rounded-xl">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 mb-1">বিস্তারিত কেস স্টাডি বিবরণ</label>
+                                <textarea id="newPortContent" required rows="4" placeholder="প্রজেক্টের বিস্তারিত বিবরণ লিখুন..." class="w-full px-4 py-3 rounded-xl"></textarea>
+                            </div>
+                            <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-xl font-bold hover:bg-blue-700 transition shadow-md flex items-center gap-2">
+                                <i class="fas fa-plus"></i> পোর্টফোলিও পাবলিশ করুন
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Existing Portfolio List -->
+                    <div class="space-y-4">
+                        <h3 class="text-lg font-black text-slate-800">বর্তমান পোর্টফোলিও তালিকা</h3>
+                        <div id="admin-portfolio-list" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                            <!-- Rendered dynamically -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 4: BOOKING SUBMISSIONS -->
+                <div id="admin-tab-bookings" class="admin-tab-panel hidden space-y-6 max-w-5xl">
+                    <div class="border-b border-slate-200 pb-5">
+                        <h2 class="text-2xl font-black text-slate-900">কাস্টমার বুকিং ও লিডস</h2>
+                        <p class="text-sm text-slate-500">ওয়েবসাইটের ফর্ম থেকে যারা সাবমিট করেছে তাদের তালিকা (Formspree এর পাশাপাশি এখানেও সেভ থাকবে)।</p>
+                    </div>
+
+                    <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="bg-slate-50 border-b border-slate-200 text-xs font-black text-slate-600 uppercase">
+                                        <th class="p-4">তারিখ</th>
+                                        <th class="p-4">কাস্টমারের নাম</th>
+                                        <th class="p-4">ফোন নাম্বার</th>
+                                        <th class="p-4">প্যাকেজ</th>
+                                        <th class="p-4 text-right">অ্যাকশন</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="admin-bookings-tbody" class="divide-y divide-slate-100 text-sm">
+                                    <!-- Rendered dynamically -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 5: ADMIN USERS & PASSWORD MANAGEMENT -->
+                <div id="admin-tab-admins" class="admin-tab-panel hidden space-y-8 max-w-4xl">
+                    <div class="border-b border-slate-200 pb-5">
+                        <h2 class="text-2xl font-black text-slate-900">অ্যাডমিন ও পাসওয়ার্ড ম্যানেজমেন্ট</h2>
+                        <p class="text-sm text-slate-500">নতুন অ্যাডমিন যোগ করুন, পাসওয়ার্ড পরিবর্তন করুন অথবা পুরোনো অ্যাডমিন রিমুভ করুন।</p>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <!-- Add New Admin -->
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 space-y-4">
+                            <h3 class="text-lg font-black text-blue-700"><i class="fas fa-user-plus"></i> নতুন অ্যাডমিন যোগ করুন</h3>
+                            <form id="addAdminForm" class="space-y-4">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-600 mb-1">নতুন Username</label>
+                                    <input type="text" id="newAdminUser" required placeholder="যেমন: junaid" class="w-full px-4 py-3 rounded-xl">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-600 mb-1">Password</label>
+                                    <input type="text" id="newAdminPass" required placeholder="শক্তিশালী পাসওয়ার্ড দিন" class="w-full px-4 py-3 rounded-xl">
+                                </div>
+                                <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-blue-700 transition">
+                                    অ্যাডমিন তৈরি করুন
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- Change Own Password -->
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 space-y-4">
+                            <h3 class="text-lg font-black text-slate-800"><i class="fas fa-key text-amber-500"></i> আপনার পাসওয়ার্ড পরিবর্তন করুন</h3>
+                            <form id="changePassForm" class="space-y-4">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-600 mb-1">বর্তমান অ্যাডমিন ইউজারনেম</label>
+                                    <input type="text" id="changePassUser" readonly class="w-full px-4 py-3 rounded-xl bg-slate-100 font-bold text-slate-500">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-600 mb-1">নতুন Password</label>
+                                    <input type="text" id="changePassNew" required placeholder="নতুন পাসওয়ার্ড লিখুন" class="w-full px-4 py-3 rounded-xl">
+                                </div>
+                                <button type="submit" class="w-full bg-slate-900 text-white py-3 rounded-xl font-bold hover:bg-blue-600 transition">
+                                    পাসওয়ার্ড আপডেট করুন
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Admin List -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                        <h3 class="text-lg font-black text-slate-800 mb-4">সকল অ্যাডমিন তালিকা</h3>
+                        <div id="admin-users-list" class="divide-y divide-slate-100">
+                            <!-- Rendered dynamically -->
+                        </div>
+                    </div>
+                </div>
+
+            </main>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- FIREBASE & APPLICATION LOGIC               -->
+    <!-- ========================================== -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, doc, getDoc, setDoc, addDoc, deleteDoc, onSnapshot, collection } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // =========================================================================
+        // IMPORTANT FOR GITHUB HOSTING:
+        // আপনার ফ্রি Firebase (console.firebase.google.com) থেকে পাওয়া config নিচে বসান।
+        // এটি বসালে যেকোনো মোবাইল/পিসি থেকে এডিট করলে সবার জন্য লাইভ সেভ হবে।
+        // =========================================================================
+        const MANUAL_FIREBASE_CONFIG = {
+            apiKey: "",
+            authDomain: "",
+            projectId: "",
+            storageBucket: "",
+            messagingSenderId: "",
+            appId: ""
+        };
+
+        // Default Website Data (Exact match with original design)
+        const DEFAULT_SETTINGS = {
+// ... existing code ... -->
+        // Global App State (Loads from LocalStorage first for instant display)
+        let siteSettings = JSON.parse(localStorage.getItem('ag_site_settings')) || { ...DEFAULT_SETTINGS };
+        let globalPortfolioEntries = JSON.parse(localStorage.getItem('ag_portfolios')) || [...DEFAULT_PORTFOLIOS];
+        let adminUsers = JSON.parse(localStorage.getItem('ag_admins')) || [{ id: "root", username: "admin", password: "password123" }];
+        let bookingLeads = JSON.parse(localStorage.getItem('ag_bookings')) || [];
+        let currentLoggedInAdmin = sessionStorage.getItem("ag_logged_admin") || null;
+
+        function syncToLocalStorage() {
+            localStorage.setItem('ag_site_settings', JSON.stringify(siteSettings));
+            localStorage.setItem('ag_portfolios', JSON.stringify(globalPortfolioEntries));
+            localStorage.setItem('ag_admins', JSON.stringify(adminUsers));
+            localStorage.setItem('ag_bookings', JSON.stringify(bookingLeads));
+        }
+
+        // Firebase Initialization
+        let db = null;
+        let auth = null;
+        let isFirebaseReady = false;
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'ads-global-agency';
+
+        async function initDatabase() {
+            try {
+                let firebaseConfig = null;
+                if (typeof __firebase_config !== 'undefined' && __firebase_config) {
+                    firebaseConfig = JSON.parse(__firebase_config);
+                } else if (MANUAL_FIREBASE_CONFIG && MANUAL_FIREBASE_CONFIG.apiKey) {
+                    firebaseConfig = MANUAL_FIREBASE_CONFIG;
+                }
+
+                if (firebaseConfig) {
+                    const app = initializeApp(firebaseConfig);
+                    auth = getAuth(app);
+                    db = getFirestore(app);
+
+                    if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                        await signInWithCustomToken(auth, __initial_auth_token);
+                    } else {
+                        await signInAnonymously(auth);
+                    }
+                    isFirebaseReady = true;
+                    setupRealtimeListeners();
+                } else {
+                    applySiteSettingsToDOM();
+                    renderAdminAll();
+                }
+            } catch (err) {
+                console.error("Database init notice:", err);
+                applySiteSettingsToDOM();
+                renderAdminAll();
+            }
+        }
+// ... existing code ... -->
+                if (snap.exists()) {
+                    siteSettings = { ...DEFAULT_SETTINGS, ...snap.data() };
+                    syncToLocalStorage();
+                } else {
+                    setDoc(settingsRef, siteSettings).catch(() => {});
+                }
+                applySiteSettingsToDOM();
+                populateAdminSettingsForm();
+            }, (err) => console.error(err));
+
+            // 2. Listen to Portfolios
+            const portCol = collection(db, 'artifacts', appId, 'public', 'data', 'portfolios');
+            onSnapshot(portCol, (snap) => {
+                if (!snap.empty) {
+                    globalPortfolioEntries = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+                    globalPortfolioEntries.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+                    syncToLocalStorage();
+                } else {
+                    DEFAULT_PORTFOLIOS.forEach(item => {
+                        addDoc(portCol, { ...item, createdAt: Date.now() }).catch(() => {});
+                    });
+                }
+                renderAdminPortfolios();
+            }, (err) => console.error(err));
+
+            // 3. Listen to Admin Users
+            const adminCol = collection(db, 'artifacts', appId, 'public', 'data', 'admins');
+            onSnapshot(adminCol, (snap) => {
+                if (!snap.empty) {
+                    adminUsers = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+                    syncToLocalStorage();
+                } else {
+                    addDoc(adminCol, { username: "admin", password: "password123" }).catch(() => {});
+                }
+                renderAdminUsersList();
+            }, (err) => console.error(err));
+
+            // 4. Listen to Bookings
+            const bookingsCol = collection(db, 'artifacts', appId, 'public', 'data', 'bookings');
+            onSnapshot(bookingsCol, (snap) => {
+                bookingLeads = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+                bookingLeads.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+                syncToLocalStorage();
+                renderAdminBookings();
+            }, (err) => console.error(err));
+        }
+
+        // ==========================================
+        // URL ROUTING FOR /admin ON GITHUB PAGES
+        // ==========================================
+        function checkAdminRoute() {
+            const path = window.location.pathname.toLowerCase();
+            const hash = window.location.hash.toLowerCase();
+            const search = window.location.search.toLowerCase();
+
+            // Supports /admin, #/admin, #admin, ?admin
+            if (path.endsWith('/admin') || path.endsWith('/admin/') || hash.includes('admin') || search.includes('admin')) {
+                showAdminPanel();
+            } else {
+                showPublicWebsite();
+            }
+        }
+// ... existing code ... -->
+            // Save to Admin Panel Database
+            if (isFirebaseReady && db && auth.currentUser) {
+                addDoc(collection(db, 'artifacts', appId, 'public', 'data', 'bookings'), leadObj).catch(() => {});
+            } else {
+                bookingLeads.unshift({ id: Date.now().toString(), ...leadObj });
+                syncToLocalStorage();
+            }
+
+            try {
+// ... existing code ... -->
+            siteSettings = updated;
+            syncToLocalStorage();
+            applySiteSettingsToDOM();
+
+            if (isFirebaseReady && db && auth.currentUser) {
+                await setDoc(doc(db, 'artifacts', appId, 'public', 'data', 'site_config', 'main'), updated);
+            }
+            showToast("ওয়েবসাইটের সকল তথ্য সফলভাবে সেভ হয়েছে!");
+        };
+
+        // Add Portfolio Handler
+        document.getElementById('addPortfolioForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const newItem = {
+                title: document.getElementById('newPortTitle').value.trim(),
+                category: document.getElementById('newPortCategory').value.trim(),
+                image: document.getElementById('newPortImage').value.trim(),
+                content: document.getElementById('newPortContent').value.trim(),
+                createdAt: Date.now()
+            };
+
+            if (isFirebaseReady && db && auth.currentUser) {
+                await addDoc(collection(db, 'artifacts', appId, 'public', 'data', 'portfolios'), newItem);
+            } else {
+                globalPortfolioEntries.unshift({ id: Date.now().toString(), ...newItem });
+                syncToLocalStorage();
+                renderAdminPortfolios();
+            }
+
+            e.target.reset();
+            showToast("নতুন পোর্টফোলিও যুক্ত করা হয়েছে!");
+        });
+
+        window.deletePortfolioItem = async function(id) {
+            if (isFirebaseReady && db && auth.currentUser) {
+                await deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'portfolios', id));
+            } else {
+                globalPortfolioEntries = globalPortfolioEntries.filter(p => p.id !== id);
+                syncToLocalStorage();
+                renderAdminPortfolios();
+            }
+            showToast("পোর্টফোলিও ডিলিট করা হয়েছে!");
+        };
+// ... existing code ... -->
+        window.deleteBooking = async function(id) {
+            if (isFirebaseReady && db && auth.currentUser) {
+                await deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'bookings', id));
+            } else {
+                bookingLeads = bookingLeads.filter(b => b.id !== id);
+                syncToLocalStorage();
+                renderAdminBookings();
+            }
+            showToast("বুকিং রেকর্ড মুছে ফেলা হয়েছে!");
+        };
+
+        // Add New Admin Handler
+        document.getElementById('addAdminForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const username = document.getElementById('newAdminUser').value.trim();
+            const password = document.getElementById('newAdminPass').value.trim();
+
+            if (adminUsers.some(u => u.username === username)) {
+                showToast("এই ইউজারনেমটি ইতিমধ্যে আছে!");
+                return;
+            }
+
+            if (isFirebaseReady && db && auth.currentUser) {
+                await addDoc(collection(db, 'artifacts', appId, 'public', 'data', 'admins'), { username, password });
+            } else {
+                adminUsers.push({ id: Date.now().toString(), username, password });
+                syncToLocalStorage();
+                renderAdminUsersList();
+            }
+            e.target.reset();
+            showToast(`নতুন অ্যাডমিন "${username}" যুক্ত হয়েছে!`);
+        });
+
+        // Change Own Password Handler
+        document.getElementById('changePassForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const newPassword = document.getElementById('changePassNew').value.trim();
+            const targetAdmin = adminUsers.find(u => u.username === currentLoggedInAdmin);
+
+            if (targetAdmin) {
+                if (isFirebaseReady && db && auth.currentUser) {
+                    await setDoc(doc(db, 'artifacts', appId, 'public', 'data', 'admins', targetAdmin.id), {
+                        username: targetAdmin.username,
+                        password: newPassword
+                    });
+                } else {
+                    targetAdmin.password = newPassword;
+                    syncToLocalStorage();
+                    renderAdminUsersList();
+                }
+                e.target.reset();
+                document.getElementById('changePassUser').value = currentLoggedInAdmin;
+                showToast("পাসওয়ার্ড সফলভাবে পরিবর্তন হয়েছে!");
+            }
+        });
+
+        window.deleteAdminUser = async function(id, username) {
+            if (adminUsers.length <= 1) {
+                showToast("অন্তত একজন অ্যাডমিন থাকতে হবে!");
+                return;
+            }
+            if (username === currentLoggedInAdmin) {
+                showToast("আপনি নিজেকে ডিলিট করতে পারবেন না!");
+                return;
+            }
+            if (isFirebaseReady && db && auth.currentUser) {
+                await deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'admins', id));
+            } else {
+                adminUsers = adminUsers.filter(u => u.id !== id);
+                syncToLocalStorage();
+                renderAdminUsersList();
+            }
+            showToast(`অ্যাডমিন "${username}" রিমুভ করা হয়েছে!`);
+        };
+// ... existing code ... -->
